@@ -1,2 +1,3 @@
 ### app()->getLocale() : 
-### str_replace
+### str_replace :
+### csrf_token()
