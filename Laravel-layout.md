@@ -9,3 +9,5 @@
 ### secure_asset() hoặc là asset() nhúng css,js,hình ảnh vào trong view của laravel
 ### secure_asset() hỗ trợ cả http và https
 ### asset() chỉ hỗ trợ http
+
+### tạo link trong laravel sử dụng 2 hàm url() hoặc secure_url()
