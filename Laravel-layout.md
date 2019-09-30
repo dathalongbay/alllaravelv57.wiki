@@ -4,3 +4,8 @@
 ### config('app.name', 'Laravel') : lấy tên ứng dụng laravel từ file cấu hình
 ### asset('js/app.js') : chèn 1 file js hoặc css vào laravel
 ### url('/') : tạo ra 1 link với link được chèn vào trong hàm url() nhớ chỉ chèn link sau tên miền domain
+
+
+### secure_asset() hoặc là asset() nhúng css,js,hình ảnh vào trong view của laravel
+### secure_asset() hỗ trợ cả http và https
+### asset() chỉ hỗ trợ http
