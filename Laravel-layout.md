@@ -11,3 +11,5 @@
 ### asset() chỉ hỗ trợ http
 
 ### tạo link trong laravel sử dụng 2 hàm url() hoặc secure_url()
+
+### @yield("tên vị trí") đặt cái lệnh này vào trong file layout để load nội dung động của các view con
